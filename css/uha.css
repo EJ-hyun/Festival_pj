@@ -1,0 +1,69 @@
+.uhaLi button {
+  all: unset;
+  cursor: pointer;
+  }
+.uhaLi button div p {
+  all : unset;
+}
+
+
+
+.uhaUl {
+  width: 100%;
+  height: 500px;
+  overflow-y: scroll;
+  margin : 0 0 10px;
+  border-radius: 9px 10px 10px 9px;
+    border: 3px solid #874FFF;
+  /* background-color: #ba9aff; */
+}
+
+.uhaUl::-webkit-scrollbar {
+  width: 10px;
+  /* background-color: #ba9aff; */
+  padding:3px;
+  border-radius: 0 8px 8px 0;
+
+}
+
+.uhaUl::-webkit-scrollbar-thumb {
+  background: #874fffb9;
+  border-radius: 0 4px 4px 0;
+  border: 1px solid #874fffb9;
+  
+}
+
+
+
+.uhaLi button {
+  width: 100%;
+  padding : 5px 0;
+  box-sizing: border-box;
+  color: black;
+  font-weight: 600;
+  border-radius: 5px 0 0 5px;
+
+  background-repeat : no-repeat;
+  background-position : center;
+  background-size: cover;
+
+
+
+  > .uhaUnhidden {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    cursor: pointer;
+    box-sizing: border-box;
+  }
+
+  > .uhaHidden {
+    text-align: right;
+    padding: 10px 15px;
+    cursor: pointer;
+    box-sizing: border-box;
+  }
+
+
+}
